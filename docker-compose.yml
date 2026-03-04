@@ -1,0 +1,10 @@
+services:
+  fitness_bot:
+    build: .
+    container_name: fitness_bot
+#    command: ["tail", "-f", "/dev/null"]
+#    ports:
+#      - "5000:5000"
+    env_file:
+      - .env
+    restart: unless-stopped
